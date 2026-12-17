@@ -122,16 +122,14 @@ const omar = {
 ## 🟥 stats `gh api users/omarkortas`
 
 <div align="center">
-<a href="https://github.com/omarkortas"><img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=omarkortas&show_icons=true&include_all_commits=true&count_private=true&theme=dark&hide_border=true&bg_color=0a0507&title_color=ff1f3d&icon_color=ff1f3d&text_color=ffffff" alt="GitHub stats" /></a>
 <a href="https://github.com/omarkortas"><img height="180" src="https://streak-stats.demolab.com?user=omarkortas&hide_border=true&background=0a0507&ring=ff1f3d&fire=ff1f3d&currStreakLabel=ff1f3d&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=8d777b" alt="Streak" /></a>
 <br/><br/>
-<a href="https://github.com/omarkortas"><img height="220" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=omarkortas&layout=donut&langs_count=8&theme=dark&hide_border=true&bg_color=0a0507&title_color=ff1f3d&icon_color=ff1f3d&text_color=ffffff" alt="Top languages" /></a>
 </div>
 
 ## 🟥 streak `git log --since=1.year`
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=omarkortas&bg_color=0a0507&color=ff1f3d&line=ff1f3d&point=FFFFFF&area=true&area_color=ff1f3d&hide_border=true" alt="Contribution graph" />
+<img width="100%" src="https://ghchart.rshah.org/ff1f3d/omarkortas" alt="Contribution calendar" />
 <img src="https://raw.githubusercontent.com/omarkortas/omarkortas/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </div>
 
